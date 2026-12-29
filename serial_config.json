@@ -1,0 +1,15 @@
+{
+  "port": "COM3",
+  "baudrate": 38400,
+  "fallback_baudrates": [19200, 9600],
+  "mac_address": 10,
+  "max_master": 127,
+  "max_info_frames": 1,
+  "scan_timeout_seconds": 30,
+  "known_devices": [
+    {
+      "mac_address": 1,
+      "instance": 315001
+    }
+  ]
+}

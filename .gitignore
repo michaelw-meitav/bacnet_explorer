@@ -1,0 +1,8 @@
+.venv/
+.venv-1/
+__pycache__/
+.claude/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+Archive

@@ -1,0 +1,2 @@
+bacnet-tools @ https://github.com/JustinANelson/BACnetTools/archive/9abe73e2d9b91c3f2fb39a5c97708c75ee873396.zip
+pyserial==3.5
