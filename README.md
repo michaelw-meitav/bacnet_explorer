@@ -17,8 +17,7 @@ python -m venv .venv
 Edit `serial_config.json`: set the COM port and baud rates for your network.
 `baudrate` is tried first, followed by `fallback_baudrates` in order.
 The supplied configuration tries 38400, 19200, then 9600 baud.
-The configuration also accepts 1200, 2400, 4800, 19200, 57600, 76800, and
-115200 baud. Set the rates to those supported by the adapter and device; the
+The configuration also accepts 76800 baud rate. Set the rates to those supported by the adapter and device; the
 additional rates have not been verified on this network. Only the configured
 rates are tried automatically.
 Choose an unused MS/TP master MAC address from 0 to 127, no greater than
